@@ -1,0 +1,20 @@
+{
+  "name": "dsh-plugin-memory",
+  "description": "Autonomous cross-session memory: memory_remember / memory_recall / memory_forget tools over the storage domain seam, plus (v2) pre-step context injection and a settings management UI.",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-storage": "^0.1.0-rc.6"
+  }
+}

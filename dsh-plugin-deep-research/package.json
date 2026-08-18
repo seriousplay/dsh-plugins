@@ -1,0 +1,22 @@
+{
+  "name": "dsh-plugin-deep-research",
+  "description": "Deep Research plugin: fixed multi-phase web research orchestration (plan -> parallel retrieval -> evidence synthesis) with a blocking model-facing tool over the workflow and subagent seams.",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./script": "./lib/script.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-workflow": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-subagent": "^0.1.0-rc.6"
+  }
+}
